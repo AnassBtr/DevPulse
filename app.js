@@ -84,6 +84,13 @@ $("pause").onclick = () => {
 $("theme").onclick = () => {
   $("theme").textContent = document.body.classList.toggle("light") ? "Dark theme" : "Light theme";
 };
-if (location.protocol === "file:" || location.hash === "#demo") $("mode").selectedIndex = 1;
+if (
+  location.protocol === "file:" ||
+  location.hash === "#demo" ||
+  location.hostname.endsWith(".github.io")
+) {
+  $("mode").selectedIndex = 1;
+  $("mode").disabled = location.hostname.endsWith(".github.io");
+}
 $("mode").onchange();
 setInterval(tick, 1000);
