@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DevPulse</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand"><span aria-hidden="true" class="mark">ϟ</span>DevPulse</div>
+        <div class="row">
+          <select id="mode" aria-label="Source">
+            <option>Live device</option>
+            <option>Sample data</option></select
+          ><button id="theme">Light theme</button>
+        </div>
+      </header>
+      <div class="spread">
+        <div>
+          <small id="status">Starting monitor</small>
+          <h1>System overview</h1>
+        </div>
+        <button id="pause">Pause</button>
+      </div>
+      <div class="grid space" id="cards"></div>
+      <p>Rolling history · 60 samples · Network rates combine all active adapters.</p>
+    </main>
+  </body>
+</html>
