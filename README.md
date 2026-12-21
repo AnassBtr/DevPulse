@@ -1,5 +1,7 @@
 # DevPulse
 
+[Open the sample dashboard](https://anassbtr.github.io/DevPulse/#demo)
+
 Watch CPU, memory, storage, GPU and network activity in a local dashboard with rolling charts and two themes.
 
 ![DevPulse preview](preview.png)
